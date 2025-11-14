@@ -1,0 +1,18 @@
+name: r4s_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - biopython
+  - matplotlib
+  - seaborn
+  - requests
+  - pip
+  - iqtree
+  - hhsuite
+  - pip:
+      - tqdm
+      - tabulate
